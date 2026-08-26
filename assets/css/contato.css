@@ -1,0 +1,284 @@
+/* Banner principal */
+.event-hero {
+    height: 350px;
+
+    background-image: url('../img/igreja_ex.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    position: relative;
+}
+
+/* Camada escura sobre a imagem */
+.event-hero-overlay {
+    width: 100%;
+    height: 100%;
+
+    background-color: rgba(6, 38, 59, 0.55);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Título */
+.event-hero h1 {
+    color: #ffffff;
+
+    font-size: 42px;
+    font-weight: 700;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 10px;
+}
+
+/* Linha abaixo do título */
+.event-hero-line {
+    width: 100px;
+    height: 3px;
+
+    background-color: #29a9df;
+
+    margin: 0 auto 15px;
+}
+
+/* Subtítulo */
+.event-hero p {
+    color: #ffffff;
+
+    font-size: 18px;
+
+    margin: 0;
+
+    font-weight: 400;
+}
+@media (max-width: 768px) {
+
+    .event-hero {
+        height: 280px;
+        background-attachment: scroll;
+    }
+
+    .event-hero h1 {
+        font-size: 30px;
+    }
+
+    .event-hero p {
+        font-size: 16px;
+    }
+}
+.info-cont {
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+.card-body{
+    height: 120px;
+    padding-left: 30px;
+}
+.card-link{
+    text-decoration: none;
+    color: inherit;
+}
+.card {
+    margin: 5px;
+    transition: all 0.3s ease;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(6, 38, 59, 0.12);
+    border-color: #29a9df;
+}
+.info-cont .card-title {
+    color: #28a9df;
+}
+.cont_line {
+    background-color: #28a9df;
+    height: 2px;
+    width: 80px;
+    margin-bottom: 10px;
+}
+.localizacao-section {
+    padding: 80px 0;
+    background-color: #f8fafc;
+}
+.mapa-container {
+    width: 100%;
+    height: 100%;
+    min-height: 450px;
+    overflow: hidden;
+    border-radius: 15px;
+    background-color: #e2e8f0;
+    border: 5px solid #ffffff;
+    box-shadow: 0 8px 25px rgba(6, 38, 59, 0.10);
+}
+.mapa-container iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 450px;
+    border: 0;
+    display: block;
+}
+.como-chegar {
+    height: 100%;
+    min-height: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px;
+    background-color: #06263b;
+    color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(6, 38, 59, 0.12);
+}
+.como-chegar-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    background-color: #29a9df;
+    color: #ffffff;
+    border-radius: 10px;
+    font-size: 23px;
+}
+.como-chegar h3 {
+    margin-bottom: 15px;
+    color: #ffffff;
+    font-size: 28px;
+    font-weight: 600;
+}
+.como-chegar p {
+    margin-bottom: 30px;
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 15px;
+    line-height: 1.7;
+}
+.btn-maps {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    width: fit-content;
+    padding: 12px 20px;
+    background-color: #29a9df;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+.btn-maps:hover {
+    background-color: #ffffff;
+    color: #06263b;
+    transform: translateY(-2px);
+}
+@media (max-width: 768px) {
+    .localizacao-section {
+        padding: 55px 0;
+    }
+    .mapa-container {
+        min-height: 350px;
+    }
+    .mapa-container iframe {
+        min-height: 350px;
+    }
+    .como-chegar {
+        min-height: auto;
+
+        padding: 30px 25px;
+    }
+    .como-chegar h3 {
+        font-size: 24px;
+    }
+}
+.form-loc {
+    text-align: center;
+}
+.form-loc {
+    padding: 80px 0;
+    background-color: #f8fafc;
+}
+.form-card {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 8px 25px rgba(6, 38, 59, 0.08);
+}
+.form-card .form-label {
+    color: #06263b;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+.form-card .form-control,
+.form-card .form-select {
+    min-height: 48px;
+    border: 1px solid #dbe3ea;
+    color: #334155;
+    font-size: 14px;
+    box-shadow: none;
+    transition: all 0.2s ease;
+}
+.form-card textarea.form-control {
+    height: auto;
+    min-height: 150px;
+    resize: vertical;
+}
+.form-card .input-group-text {
+    min-width: 48px;
+    justify-content: center;
+    background-color: #f0f9fd;
+    border: 1px solid #dbe3ea;
+    color: #29a9df;
+}
+.form-card .form-control:focus,
+.form-card .form-select:focus {
+    border-color: #29a9df;
+    box-shadow: 0 0 0 3px rgba(41, 169, 223, 0.12);
+}
+.form-card .form-control::placeholder {
+    color: #94a3b8;
+}
+.btn-enviar {
+    margin-top: 10px;
+    padding: 12px 28px;
+    background-color: #29a9df;
+    border: 2px solid #29a9df;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+.btn-enviar i {
+    margin-right: 7px;
+}
+.btn-enviar:hover {
+    background-color: #06263b;
+    border-color: #06263b;
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(6, 38, 59, 0.15);
+}
+@media (max-width: 768px) {
+    .form-loc {
+        padding: 55px 0;
+    }
+    .form-card {
+        padding: 25px 20px;
+
+        border-radius: 12px;
+    }
+    .btn-enviar {
+        width: 100%;
+
+        margin-top: 5px;
+    }
+}

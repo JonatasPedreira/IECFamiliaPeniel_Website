@@ -1,0 +1,12 @@
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos de configuração locais
+.env
+.env.local
+config.local.php
+
+# Dependências
+vendor/
+node_modules/

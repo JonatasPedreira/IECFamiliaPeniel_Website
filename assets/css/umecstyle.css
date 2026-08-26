@@ -1,0 +1,1000 @@
+/* =========================================
+   UMEC DOULOS
+========================================= */
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.umec-hero {
+
+    position: relative;
+
+    min-height: 620px;
+
+    display: flex;
+
+    align-items: center;
+
+    background-image: url('../img/Umec.png');
+
+    background-size: cover;
+
+    background-position: center;
+
+    color: #ffffff;
+
+}
+
+
+.umec-hero-overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+        90deg,
+        rgba(6, 38, 59, 0.90),
+        rgba(6, 38, 59, 0.55),
+        rgba(6, 38, 59, 0.15)
+    );
+
+}
+
+
+.umec-hero .container {
+
+    position: relative;
+
+    z-index: 2;
+
+}
+
+
+.umec-hero-content {
+
+    max-width: 650px;
+
+    padding: 80px 0;
+
+}
+
+
+.umec-hero-tag {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 8px 15px;
+
+    margin-bottom: 20px;
+
+    background-color: rgba(41, 169, 223, 0.18);
+
+    border: 1px solid rgba(41, 169, 223, 0.5);
+
+    border-radius: 50px;
+
+    color: #ffffff;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    letter-spacing: 1px;
+
+}
+
+
+.umec-hero h1 {
+
+    margin: 0;
+
+    font-size: clamp(60px, 9vw, 105px);
+
+    line-height: 0.95;
+
+    font-weight: 300;
+
+    letter-spacing: 2px;
+
+}
+
+
+.umec-hero h1 strong {
+
+    display: block;
+
+    color: #e6a51a;
+
+    font-weight: 800;
+
+}
+
+
+.umec-hero-line {
+
+    width: 90px;
+
+    height: 4px;
+
+    margin: 25px 0;
+
+    background-color: #e6a51a;
+
+}
+
+
+.umec-hero p {
+
+    margin-bottom: 30px;
+
+    color: rgba(255, 255, 255, 0.9);
+
+    font-size: 22px;
+
+    font-weight: 300;
+
+}
+
+
+.btn-umec-hero {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 13px 23px;
+
+    border: 2px solid #e6a51a;
+
+    border-radius: 8px;
+
+    background-color: #e6a51a;
+
+    color: #ffffff;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    letter-spacing: 0.5px;
+
+    transition: all 0.3s ease;
+
+}
+
+
+.btn-umec-hero:hover {
+
+    background-color: #ffffff;
+
+    border-color: #ffffff;
+
+    color: #06263b;
+
+    transform: translateY(-2px);
+
+}
+
+
+/* =========================================
+   TÍTULOS
+========================================= */
+
+.umec-section-title span {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 50px;
+
+    height: 50px;
+
+    margin-bottom: 15px;
+
+    border-radius: 9px;
+
+    background-color: #e6a51a;
+
+    color: #ffffff;
+
+    font-size: 20px;
+
+}
+
+
+.umec-section-title h2 {
+
+    margin-bottom: 8px;
+
+    color: #06263b;
+
+    font-size: 34px;
+
+    font-weight: 700;
+
+}
+
+
+.umec-section-title p {
+
+    margin-top: 15px;
+
+    color: #64748b;
+
+    font-size: 15px;
+
+}
+
+
+.umec-line {
+
+    margin-left: 0 !important;
+
+    margin-right: 0 !important;
+
+}
+
+
+/* =========================================
+   QUEM SOMOS
+========================================= */
+
+.umec-about {
+
+    padding: 90px 0;
+
+    background-color: #ffffff;
+
+}
+
+
+.umec-about-image {
+
+    position: relative;
+
+    overflow: hidden;
+
+    border-radius: 15px;
+
+    box-shadow: 0 10px 30px rgba(6, 38, 59, 0.12);
+
+}
+
+
+.umec-about-image img {
+
+    width: 100%;
+
+    height: 500px;
+
+    object-fit: cover;
+
+    display: block;
+
+}
+
+
+.umec-image-badge {
+
+    position: absolute;
+
+    left: 20px;
+
+    bottom: 20px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 10px 16px;
+
+    border-radius: 8px;
+
+    background-color: #06263b;
+
+    color: #ffffff;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    letter-spacing: 0.5px;
+
+}
+
+
+.umec-image-badge i {
+
+    color: #e6a51a;
+
+}
+
+
+.umec-text {
+
+    color: #475569;
+
+    font-size: 16px;
+
+    line-height: 1.8;
+
+}
+
+
+.umec-text strong {
+
+    color: #06263b;
+
+}
+
+
+.doulos-highlight {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    margin-top: 30px;
+
+    padding: 18px;
+
+    border-left: 4px solid #e6a51a;
+
+    border-radius: 8px;
+
+    background-color: #f0f9fd;
+
+}
+
+
+.doulos-highlight-icon {
+
+    min-width: 45px;
+
+    height: 45px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 8px;
+
+    background-color: #e6a51a;
+
+    color: #ffffff;
+
+    font-size: 18px;
+
+}
+
+
+.doulos-highlight strong {
+
+    color: #06263b;
+
+    font-size: 14px;
+
+    letter-spacing: 1px;
+
+}
+
+
+.doulos-highlight p {
+
+    margin: 3px 0 0;
+
+    color: #64748b;
+
+    font-size: 14px;
+
+}
+
+
+/* =========================================
+   NOSSA MISSÃO
+========================================= */
+
+.umec-missao {
+
+    padding: 90px 0;
+
+    background-color: #f8fafc;
+
+}
+
+
+.missao-card {
+
+    height: 100%;
+
+    padding: 35px 28px;
+
+    border: 1px solid #e2e8f0;
+
+    border-radius: 12px;
+
+    background-color: #ffffff;
+
+    text-align: center;
+
+    box-shadow: 0 5px 20px rgba(6, 38, 59, 0.05);
+
+    transition: all 0.3s ease;
+
+}
+
+
+.missao-card:hover {
+
+    transform: translateY(-7px);
+
+    box-shadow: 0 12px 30px rgba(6, 38, 59, 0.10);
+
+}
+
+
+.missao-icon {
+
+    width: 65px;
+
+    height: 65px;
+
+    margin: 0 auto 20px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 12px;
+
+    background-color: #eaf7fc;
+
+    color: #e6a51a;
+
+    font-size: 25px;
+
+}
+
+
+.missao-card h3 {
+
+    margin-bottom: 12px;
+
+    color: #06263b;
+
+    font-size: 22px;
+
+}
+
+
+.missao-card p {
+
+    margin: 0;
+
+    color: #64748b;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+
+}
+
+
+/* =========================================
+   FRASE DE DESTAQUE
+========================================= */
+
+.umec-quote {
+
+    position: relative;
+
+    min-height: 420px;
+
+    display: flex;
+
+    align-items: center;
+
+    background-image: url('../img/MGD.webp');
+
+    background-size: cover;
+
+    background-position: center;
+
+    color: #ffffff;
+
+    text-align: center;
+
+}
+
+
+.umec-quote-overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    background-color: rgba(6, 38, 59, 0.88);
+
+}
+
+
+.umec-quote .container {
+
+    position: relative;
+
+    z-index: 2;
+
+}
+
+
+.umec-quote-content {
+
+    max-width: 700px;
+
+    margin: 0 auto;
+
+}
+
+
+.umec-quote-content > i {
+
+    margin-bottom: 20px;
+
+    color: #e6a51a;
+
+    font-size: 35px;
+
+}
+
+
+.umec-quote h2 {
+
+    margin: 0;
+
+    color: #ffffff;
+
+    font-size: clamp(35px, 5vw, 60px);
+
+    line-height: 1.15;
+
+    font-weight: 700;
+
+}
+
+
+.umec-quote-line {
+
+    width: 70px;
+
+    height: 3px;
+
+    margin: 25px auto;
+
+    background-color: #e6a51a;
+
+}
+
+
+.umec-quote p {
+
+    margin: 0;
+
+    color: rgba(255, 255, 255, 0.75);
+
+    font-size: 17px;
+
+}
+
+
+/* =========================================
+   PROGRAMAÇÃO
+========================================= */
+
+.umec-programacao {
+
+    padding: 90px 0;
+
+    background-color: #ffffff;
+
+}
+
+.boto-prog {
+    text-decoration: none;
+    color: inherit;
+}
+
+.programacao-card {
+
+    height: 100%;
+
+    padding: 32px 28px;
+
+    border: 1px solid #e2e8f0;
+
+    border-radius: 12px;
+
+    background-color: #ffffff;
+
+    box-shadow: 0 5px 20px rgba(6, 38, 59, 0.05);
+
+    transition: all 0.3s ease;
+
+
+}
+
+
+.programacao-card:hover {
+
+    transform: translateY(-5px);
+
+    border-color: #e6a51a;
+
+    box-shadow: 0 10px 25px rgba(6, 38, 59, 0.10);
+
+}
+
+
+.programacao-icon {
+
+    width: 55px;
+
+    height: 55px;
+
+    margin-bottom: 20px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 10px;
+
+    background-color: #06263b;
+
+    color: #e6a51a;
+
+    font-size: 21px;
+
+}
+
+
+.programacao-tag {
+
+    color: #e6a51a;
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    letter-spacing: 1px;
+
+}
+
+
+.programacao-card h3 {
+
+    margin: 8px 0 12px;
+
+    color: #06263b;
+
+    font-size: 22px;
+
+}
+
+
+.programacao-card p {
+
+    min-height: 75px;
+
+    margin-bottom: 20px;
+
+    color: #64748b;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+
+}
+
+
+.programacao-info {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    padding-top: 15px;
+
+    border-top: 1px solid #e2e8f0;
+
+    color: #64748b;
+
+    font-size: 12px;
+
+}
+
+
+.programacao-info i {
+
+    color: #e6a51a;
+
+}
+
+
+/* =========================================
+   REDES SOCIAIS
+========================================= */
+
+.umec-social {
+
+    padding: 70px 0;
+
+    background-color: #f8fafc;
+
+}
+
+
+.umec-social-box {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 25px;
+
+    padding: 35px 40px;
+
+    border-radius: 15px;
+
+    background-color: #06263b;
+
+    box-shadow: 0 8px 25px rgba(6, 38, 59, 0.12);
+
+}
+
+
+.umec-social-icon {
+
+    min-width: 65px;
+
+    height: 65px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 12px;
+
+    background-color: #e6a51a;
+
+    color: #ffffff;
+
+    font-size: 30px;
+
+}
+
+
+.umec-social-text {
+
+    flex: 1;
+
+}
+
+
+.umec-social-text > span {
+
+    color: #e6a51a;
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    letter-spacing: 1px;
+
+}
+
+
+.umec-social-text h2 {
+
+    margin: 5px 0;
+
+    color: #ffffff;
+
+    font-size: 24px;
+
+}
+
+
+.umec-social-text p {
+
+    margin: 0;
+
+    color: rgba(255, 255, 255, 0.65);
+
+    font-size: 14px;
+
+}
+
+
+.btn-social {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 12px 20px;
+
+    border: 2px solid #e6a51a;
+
+    border-radius: 8px;
+
+    background-color: #e6a51a;
+
+    color: #ffffff;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    white-space: nowrap;
+
+    transition: all 0.3s ease;
+
+}
+
+
+.btn-social:hover {
+
+    background-color: #ffffff;
+
+    border-color: #ffffff;
+
+    color: #06263b;
+
+}
+
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 768px) {
+
+
+    /* HERO */
+
+    .umec-hero {
+
+        min-height: 550px;
+
+    }
+
+
+    .umec-hero-content {
+
+        padding: 60px 0;
+
+    }
+
+    .umec-hero h1 {
+
+        font-size: 65px;
+
+    }
+
+
+    .umec-hero p {
+
+        font-size: 18px;
+
+    }
+
+
+    /* SEÇÕES */
+
+    .umec-about,
+    .umec-missao,
+    .umec-programacao {
+
+        padding: 60px 0;
+
+    }
+
+
+    /* IMAGEM */
+
+    .umec-about-image img {
+
+        height: 350px;
+
+    }
+
+
+    /* QUOTE */
+
+    .umec-quote {
+
+        min-height: 380px;
+
+    }
+
+
+    .umec-quote h2 {
+
+        font-size: 38px;
+
+    }
+
+
+    /* PROGRAMAÇÃO */
+
+    .programacao-card p {
+
+        min-height: auto;
+
+    }
+
+
+    /* SOCIAL */
+
+    .umec-social {
+
+        padding: 50px 0;
+
+    }
+
+
+    .umec-social-box {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        padding: 30px 25px;
+
+    }
+
+
+    .umec-social-text h2 {
+
+        font-size: 22px;
+
+    }
+
+
+    .btn-social {
+
+        width: 100%;
+
+        justify-content: center;
+
+    }
+
+}

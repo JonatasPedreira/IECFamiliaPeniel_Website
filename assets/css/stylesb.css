@@ -1,0 +1,502 @@
+/* Sobre nós e história */
+/* ==========================================
+   SOBRE NÓS
+========================================== */
+
+
+/* ---------- PARALLAX ---------- */
+
+#info-nos {
+    height: 320px;
+    width: 100%;
+}
+
+.parallax-img {
+    width: 100%;
+    height: 100%;
+
+    background-image: url('../img/povo_iecpeniel.webp');
+
+    background-size: cover;
+    background-position: bottom;
+    background-attachment: fixed;
+
+    position: relative;
+}
+
+.parallax-overlay {
+    width: 100%;
+    height: 100%;
+
+    background: rgba(2, 25, 42, 0.55);
+
+    display: flex;
+    align-items: center;
+}
+
+.parallax-content {
+    color: white;
+    max-width: 650px;
+}
+
+.parallax-content span {
+    color: #29a9df;
+
+    font-size: 0.9rem;
+    font-weight: 600;
+
+    letter-spacing: 1px;
+}
+
+.parallax-content h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+
+    margin: 5px 0 10px;
+}
+
+.parallax-content p {
+    font-size: 1.1rem;
+
+    margin: 0;
+
+    max-width: 550px;
+}
+
+
+/* ---------- TÍTULOS ---------- */
+
+.section-title {
+    color: #06263b;
+
+    font-size: 2.2rem;
+
+    font-weight: 700;
+
+    margin-bottom: 8px;
+}
+
+.section-subtitle {
+    color: #64748b;
+
+    max-width: 650px;
+
+    margin: 15px auto 0;
+
+    font-size: 1rem;
+
+    line-height: 1.6;
+}
+
+.section-tag {
+    color: #29a9df;
+
+    font-size: 0.8rem;
+
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+
+    text-transform: uppercase;
+}
+
+.sb_line {
+    width: 60px;
+    height: 3px;
+
+    background-color: #29a9df;
+
+    margin: 10px auto 0;
+}
+
+.sb_line2 {
+    width: 70px;
+    height: 3px;
+
+    background-color: #29a9df;
+
+    margin: 10px 0 25px;
+}
+
+
+/* ---------- INTRODUÇÃO ---------- */
+
+.sobre-intro {
+    background-color: #ffffff;
+}
+
+.intro-text {
+    max-width: 1000px;
+
+    margin: 0 auto;
+
+    color: #334155;
+
+    font-size: 1.05rem;
+
+    line-height: 1.8;
+
+    text-align: justify;
+}
+
+.intro-text p {
+    margin-bottom: 18px;
+}
+
+
+/* ---------- HISTÓRIA ---------- */
+
+.historia-section {
+    background-color: #f8fafc;
+}
+
+.historia-card {
+    background-color: #06263b;
+
+    color: white;
+
+    border-radius: 16px;
+
+    overflow: hidden;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.historia-content {
+    padding: 40px;
+}
+
+.historia-content h2 {
+    font-size: 2rem;
+
+    font-weight: 700;
+
+    margin-top: 8px;
+}
+
+.historia-content p {
+    color: rgba(255, 255, 255, 0.9);
+
+    line-height: 1.7;
+
+    margin-bottom: 15px;
+
+    text-align: justify;
+}
+
+.historia-image {
+    width: 100%;
+    height: 100%;
+    min-height: 450px;
+}
+
+.historia-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: left center;
+    display: block;
+}
+
+
+/* ---------- NOSSA ESCOLA ---------- */
+
+.escola-section {
+    background-color: #ffffff;
+}
+
+.escola-image {
+    overflow: hidden;
+
+    border-radius: 15px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.escola-image img {
+    width: 100%;
+
+    height: 380px;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: transform 0.4s ease;
+}
+
+.escola-image:hover img {
+    transform: scale(1.03);
+}
+
+.escola-content h3 {
+    color: #06263b;
+
+    font-size: 1.8rem;
+
+    font-weight: 700;
+
+    margin-bottom: 20px;
+}
+
+.escola-content p {
+    color: #475569;
+
+    line-height: 1.7;
+
+    text-align: justify;
+}
+
+.escola-content .btn-primary {
+    background-color: #29a9df;
+
+    border-color: #29a9df;
+
+    font-weight: 600;
+
+    padding: 10px 20px;
+}
+
+.escola-content .btn-primary:hover {
+    background-color: #168ec1;
+
+    border-color: #168ec1;
+}
+
+
+/* ---------- DIRETORIA ---------- */
+
+.diretoria-section {
+    background-color: #f8fafc;
+}
+
+.diretoria-card {
+    background-color: white;
+
+    border-radius: 14px;
+
+    overflow: hidden;
+
+    border: 1px solid #e2e8f0;
+
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.07);
+
+    height: 100%;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.diretoria-card:hover {
+    transform: translateY(-7px);
+
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+.diretoria-image {
+    width: 100%;
+
+    height: 300px;
+
+    overflow: hidden;
+
+    background-color: #e2e8f0;
+}
+
+.diretoria-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: transform 0.4s ease;
+}
+
+.diretoria-card:hover .diretoria-image img {
+    transform: scale(1.04);
+}
+
+.diretoria-info {
+    text-align: center;
+
+    padding: 20px 15px 22px;
+}
+
+.diretoria-info h3 {
+    color: #06263b;
+
+    font-size: 1.1rem;
+
+    font-weight: 700;
+
+    margin-bottom: 5px;
+}
+
+.diretoria-info span {
+    color: #64748b;
+
+    font-size: 0.9rem;
+}
+
+.diretoria-line {
+    width: 40px;
+    height: 2px;
+
+    background-color: #29a9df;
+
+    margin: 12px auto;
+}
+
+.diretoria-social {
+    color: #29a9df;
+
+    font-size: 1.1rem;
+
+    text-decoration: none;
+
+    transition: color 0.2s ease;
+}
+
+.diretoria-social:hover {
+    color: #06263b;
+}
+
+
+/* ==========================================
+   RESPONSIVIDADE
+========================================== */
+
+@media (max-width: 992px) {
+
+    #info-nos {
+        height: 280px;
+    }
+
+    .parallax-content h1 {
+        font-size: 2.8rem;
+    }
+
+    .historia-image {
+        min-height: 350px;
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    /* PARALLAX */
+
+    #info-nos {
+        height: 260px;
+    }
+
+    .parallax-img {
+        background-attachment: scroll;
+    }
+
+    .parallax-content {
+        text-align: center;
+        margin: 0 auto;
+    }
+
+    .parallax-content h1 {
+        font-size: 2.3rem;
+    }
+
+    .parallax-content p {
+        font-size: 0.95rem;
+    }
+
+
+    /* TÍTULOS */
+
+    .section-title {
+        font-size: 1.8rem;
+    }
+
+
+    /* INTRODUÇÃO */
+
+    .intro-text {
+        font-size: 1rem;
+
+        text-align: left;
+    }
+
+
+    /* HISTÓRIA */
+
+    .historia-content {
+        padding: 30px 25px;
+    }
+
+    .historia-content h2 {
+        font-size: 1.7rem;
+    }
+
+    .historia-content p {
+        text-align: left;
+    }
+
+    .historia-image {
+        min-height: 300px;
+
+        height: 300px;
+    }
+
+
+    /* ESCOLA */
+
+    .escola-image img {
+        height: 300px;
+    }
+
+    .escola-content {
+        text-align: center;
+    }
+
+    .escola-content p {
+        text-align: left;
+    }
+
+
+    /* DIRETORIA */
+
+    .diretoria-image {
+        height: 320px;
+    }
+
+}
+
+
+@media (max-width: 576px) {
+
+    #info-nos {
+        height: 230px;
+    }
+
+    .parallax-content span {
+        font-size: 0.7rem;
+    }
+
+    .parallax-content h1 {
+        font-size: 2rem;
+    }
+
+    .parallax-content p {
+        font-size: 0.85rem;
+    }
+
+    .historia-content {
+        padding: 25px 20px;
+    }
+
+    .diretoria-image {
+        height: 350px;
+    }
+
+}
